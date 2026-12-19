@@ -1,0 +1,30 @@
+{
+ "_by": {
+  "maker": "qwen",
+  "model": "or-qwen3.7-flash",
+  "mold_version": "1.0.0",
+  "provider": "openrouter",
+  "source": "model"
+ },
+ "id": "s-R-spoiled-spoiled-limit-edge",
+ "row": {
+  "at": "2026-03-06T18:00+00:00",
+  "cite": [
+   "spoiled_items_complaint"
+  ],
+  "id": "spoiled-limit-edge",
+  "no": [
+   "credit",
+   "refund"
+  ],
+  "set": {
+   "orders.delivered_at": "2026-03-06T17:00",
+   "orders.lines[0].price": "30000",
+   "ticket.text": "The satay was rotten, picture is here."
+  },
+  "text": "The satay was rotten, picture is here."
+ },
+ "rules": [
+  "R-spoiled"
+ ]
+}

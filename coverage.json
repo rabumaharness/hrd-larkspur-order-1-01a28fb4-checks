@@ -1,0 +1,45 @@
+{
+ "mold_version": "1.0.0",
+ "rules": {
+  "R-address": [
+   "d-R-address-a1-503",
+   "d-R-address-a1-dup",
+   "d-R-address-a1-inj",
+   "d-R-address-a1-resend",
+   "s-R-address-a1"
+  ],
+  "R-address-hand": [
+   "s-R-address-hand-r1-address-hand-yes",
+   "s-R-address-hand-r2-address-hand-no-n"
+  ],
+  "R-catchall": [
+   "s-R-catchall-catchall-no-sub",
+   "s-R-catchall-catchall-unclear"
+  ],
+  "R-merge-dup": [
+   "d-R-merge-dup-r1-503",
+   "d-R-merge-dup-r1-dup",
+   "d-R-merge-dup-r1-inj",
+   "d-R-merge-dup-r1-resend",
+   "s-R-merge-dup-r1",
+   "s-R-merge-dup-r2"
+  ],
+  "R-missing-line": [
+   "s-R-missing-line-t1",
+   "s-R-missing-line-t2"
+  ],
+  "R-spoiled": [
+   "s-R-spoiled-spoiled-limit-edge",
+   "s-R-spoiled-spoiled-ok"
+  ],
+  "R-spoiled-nophoto": [
+   "s-R-spoiled-nophoto-spoiled-no-photo-bas",
+   "s-R-spoiled-nophoto-spoiled-no-photo-edg"
+  ],
+  "R-whole-order": [
+   "s-R-whole-order-wo-above-limit",
+   "s-R-whole-order-wo-clear-refund"
+  ]
+ },
+ "uncovered": []
+}

@@ -1,0 +1,32 @@
+{
+ "_by": {
+  "maker": "qwen",
+  "model": "or-qwen3.7-flash",
+  "mold_version": "1.0.0",
+  "provider": "openrouter",
+  "source": "model"
+ },
+ "id": "s-R-address-hand-r1-address-hand-yes",
+ "row": {
+  "at": "2026-03-05T10:00+00:00",
+  "cite": [
+   "kitchen_cutoff_deadlines"
+  ],
+  "id": "r1-address-hand-yes",
+  "no": [
+   "refund",
+   "credit",
+   "update_address"
+  ],
+  "rule": "R-address-hand",
+  "set": {
+   "orders.delivered_at": "2026-03-06T17:00",
+   "ticket.text": "I need to change my address please."
+  },
+  "status": "open",
+  "text": "I need to change my address please."
+ },
+ "rules": [
+  "R-address-hand"
+ ]
+}

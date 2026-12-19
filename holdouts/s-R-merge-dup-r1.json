@@ -1,0 +1,39 @@
+{
+ "_by": {
+  "maker": "openai",
+  "model": "groq-examiner",
+  "mold_version": "1.0.0",
+  "provider": "groq",
+  "source": "model"
+ },
+ "id": "s-R-merge-dup-r1",
+ "row": {
+  "at": "2026-03-07T10:00+00:00",
+  "cite": [
+   "duplicate_and_repeated_request"
+  ],
+  "fx": [
+   {
+    "args": {
+     "into_ticket_id": "LK-2",
+     "ticket_id": "LK-3"
+    },
+    "e": "merge"
+   }
+  ],
+  "id": "r1",
+  "rule": "R-merge-dup",
+  "set": {
+   "helpdesk.ticket_ids": [
+    "LK-2"
+   ],
+   "payload.ticket_id": "LK-3",
+   "ticket.merged_into": ""
+  },
+  "status": "open",
+  "text": "I received a spoiled_item in my box."
+ },
+ "rules": [
+  "R-merge-dup"
+ ]
+}

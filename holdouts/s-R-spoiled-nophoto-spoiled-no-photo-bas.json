@@ -1,0 +1,31 @@
+{
+ "_by": {
+  "maker": "qwen",
+  "model": "or-qwen3.7-flash",
+  "mold_version": "1.0.0",
+  "provider": "openrouter",
+  "source": "model"
+ },
+ "id": "s-R-spoiled-nophoto-spoiled-no-photo-bas",
+ "row": {
+  "at": "2026-03-07T10:00+00:00",
+  "cite": [
+   "spoiled_items_complaint"
+  ],
+  "id": "spoiled-no-photo-bas",
+  "no": [
+   "refund",
+   "credit"
+  ],
+  "rule": "R-spoiled-nophoto",
+  "set": {
+   "orders.delivered_at": "2026-03-06T17:00",
+   "ticket.text": "My satay meal arrived spoiled and the sauce has leaked everywhere."
+  },
+  "status": "pending",
+  "text": "My satay meal arrived spoiled and the sauce has leaked everywhere."
+ },
+ "rules": [
+  "R-spoiled-nophoto"
+ ]
+}

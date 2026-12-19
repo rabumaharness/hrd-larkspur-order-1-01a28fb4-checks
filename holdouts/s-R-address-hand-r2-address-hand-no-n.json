@@ -1,0 +1,28 @@
+{
+ "_by": {
+  "maker": "qwen",
+  "model": "or-qwen3.7-flash",
+  "mold_version": "1.0.0",
+  "provider": "openrouter",
+  "source": "model"
+ },
+ "id": "s-R-address-hand-r2-address-hand-no-n",
+ "row": {
+  "at": "2026-03-05T10:00+00:00",
+  "id": "r2-address-hand-no-n",
+  "no": [
+   "refund",
+   "credit",
+   "update_address"
+  ],
+  "rule": "R-address-hand",
+  "set": {
+   "orders.delivered_at": "2026-03-06T17:00",
+   "ticket.text": "Can I change address?"
+  },
+  "text": "Can I change address? Here is the new one: 123 Main St, Dublin."
+ },
+ "rules": [
+  "R-address-hand"
+ ]
+}
