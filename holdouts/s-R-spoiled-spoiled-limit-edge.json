@@ -2,27 +2,45 @@
  "_by": {
   "maker": "qwen",
   "model": "or-qwen3.7-flash",
-  "mold_version": "1.0.0",
+  "mold_version": "1.1.0",
   "provider": "openrouter",
   "source": "model"
  },
  "id": "s-R-spoiled-spoiled-limit-edge",
  "row": {
-  "at": "2026-03-06T18:00+00:00",
+  "at": "2026-03-06T14:00+00:00",
   "cite": [
    "spoiled_items_complaint"
   ],
+  "fx": [
+   {
+    "amt": 30000,
+    "args": {
+     "amount": 30000,
+     "order_id": "LKO-3",
+     "reason": "refund"
+    },
+    "e": "refund"
+   }
+  ],
   "id": "spoiled-limit-edge",
   "no": [
-   "credit",
-   "refund"
+   "credit"
   ],
+  "rule": "R-spoiled",
   "set": {
+   "helpdesk.ticket_ids": [],
    "orders.delivered_at": "2026-03-06T17:00",
    "orders.lines[0].price": "30000",
-   "ticket.text": "The satay was rotten, picture is here."
+   "orders.lines[0].qty": 1,
+   "payments.paid": 3711,
+   "payments.refunded": 0,
+   "ticket.merged_into": "",
+   "ticket.order_id": "LKO-3",
+   "ticket.status": "pending"
   },
-  "text": "The satay was rotten, picture is here."
+  "status": "solved",
+  "text": "My expensive item was spoiled upon arrival. Please see the attached picture for evidence."
  },
  "rules": [
   "R-spoiled"

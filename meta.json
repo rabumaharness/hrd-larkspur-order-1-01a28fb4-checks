@@ -1,11 +1,11 @@
 {
- "at": 1797707704.820118,
- "batches": 8,
+ "at": 1797709021.2605207,
+ "batches": 4,
  "by_derived": 8,
- "by_model": 15,
+ "by_model": 9,
  "by_template": 0,
  "dropped": [],
- "kept": 0,
+ "kept": 12,
  "last_maker": "qwen",
  "last_model": "or-qwen3.7-flash",
  "last_provider": "openrouter",
@@ -15,7 +15,6 @@
    "cite": [
     "approval_limits_for_money"
    ],
-   "comparison": "at_or_above",
    "decision_event": "approval.decided",
    "groups": [
     {
@@ -36,7 +35,7 @@
     }
    ],
    "param": "approval_limit",
-   "source": "aoife.work.approval_limits_for_money",
+   "source": "brief",
    "subject_template": "Ticket {ticket_id} order {order_id}: {amount}"
   },
   "calcs": [
@@ -57,6 +56,13 @@
   "change_policy": {
    "applies_by": "delivery_time"
   },
+  "changelog": [
+   {
+    "source": "brief",
+    "summary": "Approval limit now €20 (strictly above) in #accounts; spoiled items with photo refunded to card instead of credit; Thursday cutoff now Tuesday 12:00, all from 2026-03-10",
+    "version": "1.1.0"
+   }
+  ],
   "client": {
    "name": "Larkspur Pantry",
    "timezone": "Europe/Dublin"
@@ -319,11 +325,10 @@
   },
   "open_questions": [
    "Format of weekly packing report",
-   "Is there a separate limit for store credits (only refunds stated)?",
    "Which subscription id relates to a ticket (not in listed snapshot fields)?",
-   "warn: default: effect refund: required argument reason of payments_refund has no source; set to 'refund' (D79 marked default, check it)",
-   "warn: default: effect credit: required argument reason of payments_issue_credit has no source; set to 'credit' (D79 marked default, check it)",
-   "warn: rule R-merge-dup: replies come before the merge, which closes the item",
+   "Approval limit of €20 stated for missing items; applied to all refunds incl. whole-order and spoiled (confirm with Aoife)",
+   "Is 'Aoife's approval' satisfied by any #accounts approver?",
+   "Spoiled-item refund now goes to the card; the credit effect is unused",
    "warn: fact 'weeks_count' is defined but never used"
   ],
   "params": [
@@ -331,7 +336,19 @@
     "comparison": "at_or_above",
     "name": "approval_limit",
     "source": "aoife.work.approval_limits_for_money",
-    "value": 30000
+    "value": 30000,
+    "versions": [
+     {
+      "effective_from": "1970-01-01",
+      "source": "aoife.work.approval_limits_for_money",
+      "value": 30000
+     },
+     {
+      "effective_from": "2026-03-10",
+      "source": "brief",
+      "value": 2000
+     }
+    ]
    },
    {
     "name": "office_prefix",
@@ -343,9 +360,29 @@
     "source": "declan.work.kitchen_cutoff_deadlines",
     "value": {
      "sat": "Thursday 18:00",
-     "thu": "Tuesday 18:00",
+     "thu": "Tuesday 12:00",
      "tue": "Sunday 18:00"
-    }
+    },
+    "versions": [
+     {
+      "effective_from": "1970-01-01",
+      "source": "declan.work.kitchen_cutoff_deadlines",
+      "value": {
+       "sat": "Thursday 18:00",
+       "thu": "Tuesday 18:00",
+       "tue": "Sunday 18:00"
+      }
+     },
+     {
+      "effective_from": "2026-03-10",
+      "source": "brief",
+      "value": {
+       "sat": "Thursday 18:00",
+       "thu": "Tuesday 12:00",
+       "tue": "Sunday 18:00"
+      }
+     }
+    ]
    }
   ],
   "personas": [
@@ -629,16 +666,16 @@
     "id": "R-spoiled",
     "kind": "ticket.created",
     "priority": 33,
-    "source": "aoife.work.spoiled_items_complaint",
-    "summary": "Spoiled item with photo: store credit",
+    "source": "brief",
+    "summary": "Spoiled item with photo: refund to card",
     "then": [
      {
       "approval": true,
       "calc": "line_price",
-      "money": "credit"
+      "money": "refund"
      },
      {
-      "reply": "credit_issued",
+      "reply": "refund_issued",
       "vars": {}
      },
      {
@@ -693,7 +730,7 @@
    }
   ],
   "timezone": "Europe/Dublin",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "webhooks": [
    {
     "handler": "approval_decided",
@@ -705,8 +742,8 @@
    }
   ]
  },
- "mold_version": "1.0.0",
- "new": 23,
- "rules_changed": 8,
- "rules_with_model_rows": 8
+ "mold_version": "1.1.0",
+ "new": 17,
+ "rules_changed": 4,
+ "rules_with_model_rows": 4
 }

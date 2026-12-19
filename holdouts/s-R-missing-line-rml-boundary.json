@@ -1,0 +1,46 @@
+{
+ "_by": {
+  "maker": "qwen",
+  "model": "or-qwen3.7-flash",
+  "mold_version": "1.1.0",
+  "provider": "openrouter",
+  "source": "model"
+ },
+ "id": "s-R-missing-line-rml-boundary",
+ "row": {
+  "at": "2026-03-06T17:59+00:00",
+  "cite": [
+   "missing_items_complaint"
+  ],
+  "fx": [
+   {
+    "amt": 1250,
+    "args": {
+     "amount": 1250,
+     "idempotency_key": null,
+     "order_id": "LKO-3",
+     "reason": "refund"
+    },
+    "e": "refund"
+   }
+  ],
+  "id": "rml-boundary",
+  "no": [
+   "credit"
+  ],
+  "set": {
+   "orders.delivered_at": "2026-03-06T17:00",
+   "orders.lines[0].price": "12.50",
+   "orders.lines[0].qty": 1,
+   "payments.paid": 3711,
+   "payments.refunded": 0,
+   "ticket.order_id": "LKO-3",
+   "ticket.status": "pending"
+  },
+  "status": "solved",
+  "text": "The satay didn't turn up. Please refund the line item price."
+ },
+ "rules": [
+  "R-missing-line"
+ ]
+}

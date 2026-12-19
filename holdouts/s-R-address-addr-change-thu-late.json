@@ -1,0 +1,27 @@
+{
+ "_by": {
+  "maker": "qwen",
+  "model": "or-qwen3.7-flash",
+  "mold_version": "1.1.0",
+  "provider": "openrouter",
+  "source": "model"
+ },
+ "id": "s-R-address-addr-change-thu-late",
+ "row": {
+  "at": "2026-03-05T13:00+00:00",
+  "id": "addr-change-thu-late",
+  "no": [
+   "update_address"
+  ],
+  "rule": "R-address",
+  "set": {
+   "cutoff.thu": "Tuesday 12:00",
+   "orders.delivered_at": "2026-03-12T17:00+00:00",
+   "ticket.text": "I need to change my address to 456 Old Lane."
+  },
+  "text": "I need to change my address to 456 Old Lane."
+ },
+ "rules": [
+  "R-address"
+ ]
+}

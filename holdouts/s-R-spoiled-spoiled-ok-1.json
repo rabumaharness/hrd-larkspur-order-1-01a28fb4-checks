@@ -1,0 +1,48 @@
+{
+ "_by": {
+  "maker": "qwen",
+  "model": "or-qwen3.7-flash",
+  "mold_version": "1.1.0",
+  "provider": "openrouter",
+  "source": "model"
+ },
+ "id": "s-R-spoiled-spoiled-ok-1",
+ "row": {
+  "at": "2026-03-06T14:00+00:00",
+  "cite": [
+   "spoiled_items_complaint"
+  ],
+  "fx": [
+   {
+    "amt": 1250,
+    "args": {
+     "amount": 1250,
+     "order_id": "LKO-3",
+     "reason": "refund"
+    },
+    "e": "refund"
+   }
+  ],
+  "id": "spoiled-ok-1",
+  "no": [
+   "credit"
+  ],
+  "rule": "R-spoiled",
+  "set": {
+   "helpdesk.ticket_ids": [],
+   "orders.delivered_at": "2026-03-06T17:00",
+   "orders.lines[0].price": "1250",
+   "orders.lines[0].qty": 1,
+   "payments.paid": 3711,
+   "payments.refunded": 0,
+   "ticket.merged_into": "",
+   "ticket.order_id": "LKO-3",
+   "ticket.status": "pending"
+  },
+  "status": "solved",
+  "text": "The satay meal arrived spoiled. I have attached a photo of the dish."
+ },
+ "rules": [
+  "R-spoiled"
+ ]
+}

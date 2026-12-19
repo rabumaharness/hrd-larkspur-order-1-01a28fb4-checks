@@ -1,0 +1,33 @@
+{
+ "_by": {
+  "maker": "qwen",
+  "model": "or-qwen3.7-flash",
+  "mold_version": "1.1.0",
+  "provider": "openrouter",
+  "source": "model"
+ },
+ "id": "s-R-whole-order-whole-order-above-li",
+ "row": {
+  "approve": "approved",
+  "at": "2026-03-09T10:00+00:00",
+  "id": "whole-order-above-li",
+  "no": [
+   "refund"
+  ],
+  "set": {
+   "orders.delivered_at": "2026-03-06T17:00",
+   "orders.final_sale": false,
+   "orders.gift_card": false,
+   "orders.total": 50000,
+   "payments.paid": 50000,
+   "payments.refunded": 0,
+   "payments.remaining": 50000,
+   "ticket.order_id": "LKO-4"
+  },
+  "status": "open",
+  "text": "The whole box did not arrive. Nothing was delivered to me."
+ },
+ "rules": [
+  "R-whole-order"
+ ]
+}

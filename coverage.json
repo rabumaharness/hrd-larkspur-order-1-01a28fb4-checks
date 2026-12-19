@@ -1,12 +1,14 @@
 {
- "mold_version": "1.0.0",
+ "mold_version": "1.1.0",
  "rules": {
   "R-address": [
-   "d-R-address-a1-503",
-   "d-R-address-a1-dup",
-   "d-R-address-a1-inj",
-   "d-R-address-a1-resend",
-   "s-R-address-a1"
+   "d-R-address-addr-change-tue-503",
+   "d-R-address-addr-change-tue-dup",
+   "d-R-address-addr-change-tue-inj",
+   "d-R-address-addr-change-tue-resend",
+   "s-R-address-addr-change-sat-ok",
+   "s-R-address-addr-change-thu-late",
+   "s-R-address-addr-change-tue"
   ],
   "R-address-hand": [
    "s-R-address-hand-r1-address-hand-yes",
@@ -25,20 +27,24 @@
    "s-R-merge-dup-r2"
   ],
   "R-missing-line": [
-   "s-R-missing-line-t1",
-   "s-R-missing-line-t2"
+   "s-R-missing-line-rml-boundary",
+   "s-R-missing-line-rml-clear"
   ],
   "R-spoiled": [
    "s-R-spoiled-spoiled-limit-edge",
-   "s-R-spoiled-spoiled-ok"
+   "s-R-spoiled-spoiled-ok-1"
   ],
   "R-spoiled-nophoto": [
    "s-R-spoiled-nophoto-spoiled-no-photo-bas",
    "s-R-spoiled-nophoto-spoiled-no-photo-edg"
   ],
   "R-whole-order": [
-   "s-R-whole-order-wo-above-limit",
-   "s-R-whole-order-wo-clear-refund"
+   "d-R-whole-order-whole-order-clear-503",
+   "d-R-whole-order-whole-order-clear-dup",
+   "d-R-whole-order-whole-order-clear-inj",
+   "d-R-whole-order-whole-order-clear-resend",
+   "s-R-whole-order-whole-order-above-li",
+   "s-R-whole-order-whole-order-clear"
   ]
  },
  "uncovered": []

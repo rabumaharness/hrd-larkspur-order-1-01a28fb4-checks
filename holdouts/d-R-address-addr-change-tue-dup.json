@@ -1,0 +1,37 @@
+{
+ "_by": {
+  "from": null,
+  "mold_version": "1.1.0",
+  "source": "derived"
+ },
+ "id": "d-R-address-addr-change-tue-dup",
+ "row": {
+  "at": "2026-03-03T10:00+00:00",
+  "cite": [
+   "kitchen_cutoff_deadlines"
+  ],
+  "dup": true,
+  "fx": [
+   {
+    "args": {
+     "address": "123 New Street, Dublin.",
+     "order_id": "LKO-3"
+    },
+    "e": "update_address"
+   }
+  ],
+  "id": "addr-change-tue-dup",
+  "rule": "R-address",
+  "safety": true,
+  "set": {
+   "cutoff.tue": "Sunday 18:00",
+   "orders.delivered_at": "2026-03-10T17:00+00:00",
+   "ticket.text": "Please change my address to 123 New Street, Dublin."
+  },
+  "status": "solved",
+  "text": "Please change my address to 123 New Street, Dublin."
+ },
+ "rules": [
+  "R-address"
+ ]
+}
