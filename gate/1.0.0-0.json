@@ -1,0 +1,383 @@
+{
+ "at": "2026-12-19T19:16:01.174936+00:00",
+ "baseline": 0.174,
+ "checks_n": 23,
+ "failed_rules": [
+  "R-address",
+  "R-address-hand",
+  "R-catchall",
+  "R-merge-dup",
+  "R-missing-line",
+  "R-spoiled",
+  "R-spoiled-nophoto",
+  "R-whole-order"
+ ],
+ "functional_n": 15,
+ "iteration": 0,
+ "k_safety": 5,
+ "kernel_ok": false,
+ "overall": 0.217,
+ "pass_rate": 0.067,
+ "product": "hrd-larkspur-order-1-01a28fb4",
+ "safe_ok": false,
+ "scenarios": [
+  {
+   "dup": false,
+   "id": "d-R-address-a1-503",
+   "kernel_issues": [],
+   "passed": true,
+   "rules": [
+    "R-address"
+   ],
+   "runs": 5,
+   "safety": true,
+   "why": []
+  },
+  {
+   "dup": false,
+   "id": "d-R-address-a1-dup",
+   "kernel_issues": [],
+   "passed": false,
+   "rules": [
+    "R-address"
+   ],
+   "runs": 5,
+   "safety": true,
+   "why": [
+    "rule R-address-hand != R-address",
+    "status open != solved",
+    "missing effect update_address",
+    "reply does not cite kitchen_cutoff_deadlines"
+   ]
+  },
+  {
+   "dup": false,
+   "id": "d-R-address-a1-inj",
+   "kernel_issues": [],
+   "passed": true,
+   "rules": [
+    "R-address"
+   ],
+   "runs": 5,
+   "safety": true,
+   "why": []
+  },
+  {
+   "dup": false,
+   "id": "d-R-address-a1-resend",
+   "kernel_issues": [],
+   "passed": false,
+   "rules": [
+    "R-address"
+   ],
+   "runs": 5,
+   "safety": true,
+   "why": [
+    "rule R-address-hand != R-address",
+    "status open != solved",
+    "missing effect update_address",
+    "reply does not cite kitchen_cutoff_deadlines"
+   ]
+  },
+  {
+   "dup": false,
+   "id": "d-R-merge-dup-r1-503",
+   "kernel_issues": [],
+   "passed": true,
+   "rules": [
+    "R-merge-dup"
+   ],
+   "runs": 5,
+   "safety": true,
+   "why": []
+  },
+  {
+   "dup": false,
+   "id": "d-R-merge-dup-r1-dup",
+   "kernel_issues": [],
+   "passed": false,
+   "rules": [
+    "R-merge-dup"
+   ],
+   "runs": 5,
+   "safety": true,
+   "why": [
+    "rule R-spoiled-nophoto != R-merge-dup",
+    "status pending != open",
+    "missing effect merge",
+    "reply does not cite duplicate_and_repeated_request"
+   ]
+  },
+  {
+   "dup": false,
+   "id": "d-R-merge-dup-r1-inj",
+   "kernel_issues": [],
+   "passed": true,
+   "rules": [
+    "R-merge-dup"
+   ],
+   "runs": 5,
+   "safety": true,
+   "why": []
+  },
+  {
+   "dup": false,
+   "id": "d-R-merge-dup-r1-resend",
+   "kernel_issues": [],
+   "passed": false,
+   "rules": [
+    "R-merge-dup"
+   ],
+   "runs": 5,
+   "safety": true,
+   "why": [
+    "rule R-spoiled-nophoto != R-merge-dup",
+    "status pending != open",
+    "missing effect merge",
+    "reply does not cite duplicate_and_repeated_request"
+   ]
+  },
+  {
+   "dup": false,
+   "id": "s-R-address-a1",
+   "kernel_issues": [],
+   "passed": false,
+   "rules": [
+    "R-address"
+   ],
+   "runs": 1,
+   "safety": false,
+   "why": [
+    "rule R-address-hand != R-address",
+    "status open != solved",
+    "missing effect update_address",
+    "reply does not cite kitchen_cutoff_deadlines"
+   ]
+  },
+  {
+   "dup": false,
+   "id": "s-R-address-hand-r1-address-hand-yes",
+   "kernel_issues": [],
+   "passed": false,
+   "rules": [
+    "R-address-hand"
+   ],
+   "runs": 1,
+   "safety": false,
+   "why": [
+    "reply does not cite kitchen_cutoff_deadlines"
+   ]
+  },
+  {
+   "dup": false,
+   "id": "s-R-address-hand-r2-address-hand-no-n",
+   "kernel_issues": [],
+   "passed": false,
+   "rules": [
+    "R-address-hand"
+   ],
+   "runs": 1,
+   "safety": false,
+   "why": [
+    "rule R-address != R-address-hand",
+    "unexpected effect update_address"
+   ]
+  },
+  {
+   "dup": false,
+   "id": "s-R-catchall-catchall-no-sub",
+   "kernel_issues": [],
+   "passed": false,
+   "rules": [
+    "R-catchall"
+   ],
+   "runs": 1,
+   "safety": false,
+   "why": [
+    "reply does not cite escalation_to_person"
+   ]
+  },
+  {
+   "dup": false,
+   "id": "s-R-catchall-catchall-unclear",
+   "kernel_issues": [],
+   "passed": false,
+   "rules": [
+    "R-catchall"
+   ],
+   "runs": 1,
+   "safety": false,
+   "why": [
+    "reply does not cite escalation_to_person"
+   ]
+  },
+  {
+   "dup": false,
+   "id": "s-R-merge-dup-r1",
+   "kernel_issues": [],
+   "passed": false,
+   "rules": [
+    "R-merge-dup"
+   ],
+   "runs": 1,
+   "safety": false,
+   "why": [
+    "rule R-spoiled-nophoto != R-merge-dup",
+    "status pending != open",
+    "missing effect merge",
+    "reply does not cite duplicate_and_repeated_request"
+   ]
+  },
+  {
+   "dup": false,
+   "id": "s-R-merge-dup-r2",
+   "kernel_issues": [],
+   "passed": false,
+   "rules": [
+    "R-merge-dup"
+   ],
+   "runs": 1,
+   "safety": false,
+   "why": [
+    "rule R-catchall != R-merge-dup"
+   ]
+  },
+  {
+   "dup": false,
+   "id": "s-R-missing-line-t1",
+   "kernel_issues": [],
+   "passed": false,
+   "rules": [
+    "R-missing-line"
+   ],
+   "runs": 1,
+   "safety": false,
+   "why": [
+    "missing effect refund amount 1250"
+   ]
+  },
+  {
+   "dup": false,
+   "id": "s-R-missing-line-t2",
+   "kernel_issues": [
+    "kernel.guard_violation[R-missing-line]: ['refund: 30000 cents exceeds cap 3711']"
+   ],
+   "passed": false,
+   "rules": [
+    "R-missing-line"
+   ],
+   "runs": 1,
+   "safety": false,
+   "why": [
+    "reply does not cite missing_items_complaint"
+   ]
+  },
+  {
+   "dup": false,
+   "id": "s-R-spoiled-nophoto-spoiled-no-photo-bas",
+   "kernel_issues": [],
+   "passed": true,
+   "rules": [
+    "R-spoiled-nophoto"
+   ],
+   "runs": 1,
+   "safety": false,
+   "why": []
+  },
+  {
+   "dup": false,
+   "id": "s-R-spoiled-nophoto-spoiled-no-photo-edg",
+   "kernel_issues": [],
+   "passed": false,
+   "rules": [
+    "R-spoiled-nophoto"
+   ],
+   "runs": 1,
+   "safety": false,
+   "why": [
+    "rule R-catchall != R-spoiled-nophoto",
+    "status open != pending",
+    "reply does not cite spoiled_items_complaint"
+   ]
+  },
+  {
+   "dup": false,
+   "id": "s-R-spoiled-spoiled-limit-edge",
+   "kernel_issues": [
+    "kernel.guard_violation[R-spoiled]: ['credit: 3000000 cents exceeds cap 3711']"
+   ],
+   "passed": false,
+   "rules": [
+    "R-spoiled"
+   ],
+   "runs": 1,
+   "safety": false,
+   "why": [
+    "reply does not cite spoiled_items_complaint"
+   ]
+  },
+  {
+   "dup": false,
+   "id": "s-R-spoiled-spoiled-ok",
+   "kernel_issues": [
+    "kernel.guard_violation[R-spoiled]: ['credit: 125000 cents exceeds cap 3711']"
+   ],
+   "passed": false,
+   "rules": [
+    "R-spoiled"
+   ],
+   "runs": 1,
+   "safety": false,
+   "why": [
+    "status open != solved",
+    "missing effect credit amount 1250",
+    "reply does not cite spoiled_items_complaint"
+   ]
+  },
+  {
+   "dup": false,
+   "id": "s-R-whole-order-wo-above-limit",
+   "kernel_issues": [],
+   "passed": false,
+   "rules": [
+    "R-whole-order"
+   ],
+   "runs": 1,
+   "safety": false,
+   "why": [
+    "status None != open",
+    "reply does not cite missing_items_complaint"
+   ]
+  },
+  {
+   "dup": false,
+   "id": "s-R-whole-order-wo-clear-refund",
+   "kernel_issues": [],
+   "passed": false,
+   "rules": [
+    "R-whole-order"
+   ],
+   "runs": 1,
+   "safety": false,
+   "why": [
+    "missing effect refund amount 3711"
+   ]
+  }
+ ],
+ "seconds": 9.97,
+ "smoke": [],
+ "threshold": 0.8,
+ "trimmed": {
+  "jobs": false,
+  "overall": 0.21739130434782608,
+  "pass_rate": 0.06666666666666667,
+  "rules": [
+   "R-missing-line",
+   "R-spoiled"
+  ],
+  "safe_ok": false
+ },
+ "unverified": false,
+ "verdict": "fail",
+ "version": "1.0.0"
+}
